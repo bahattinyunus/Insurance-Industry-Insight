@@ -156,3 +156,7 @@ Sorularınız, önerileriniz veya işbirlikleri için:
 <center>
 <i>"Risk yönetimi, belirsizliğe bir yapı kazandırma sanatıdır."</i>
 </center>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
