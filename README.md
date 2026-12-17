@@ -10,7 +10,7 @@
 
 ---
 
-## � İçindekiler
+## • İçindekiler
 1.  [Manifesto](#-manifesto)
 2.  [Proje Hakkında](#-proje-hakkında)
 3.  [Özellikler](#-özellikler)
@@ -76,7 +76,7 @@ Projemiz, sürdürülebilirlik ve performans odaklı modern bir teknoloji yığ�
 
 ---
 
-## � Kurulum & Kullanım
+## • Kurulum & Kullanım
 
 Bilgisayarınızda bu projeyi çalıştırmak için aşağıdaki adımları izleyin.
 
